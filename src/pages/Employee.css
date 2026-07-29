@@ -1,0 +1,273 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#F7F5F0;
+  color:#16233A;
+}
+
+.employer{
+  width:100%;
+}
+
+/* Hero Section */
+
+.employer-hero{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.hero-left{
+  flex:1;
+  min-width:300px;
+}
+
+.hero-tag{
+  color:#B8862E;
+  font-size:15px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+.hero-left h1{
+  font-size:50px;
+  margin:20px 0;
+  color:#16233A;
+  line-height:1.2;
+}
+
+.hero-left p{
+  font-size:18px;
+  color:#666;
+  line-height:30px;
+  margin-bottom:30px;
+}
+
+.hero-btn{
+  background:#16233A;
+  color:#fff;
+  border:none;
+  padding:14px 28px;
+  border-radius:6px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  cursor:pointer;
+  font-size:16px;
+  transition:.3s;
+}
+
+.hero-btn:hover{
+  background:#223252;
+}
+
+.hero-right{
+  flex:1;
+  min-width:300px;
+}
+
+.hero-right img{
+  width:100%;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Benefits */
+
+.benefits{
+  max-width:1200px;
+  margin:auto;
+  padding:70px 20px;
+}
+
+.benefits h2{
+  text-align:center;
+  font-size:38px;
+  margin-bottom:40px;
+}
+
+.benefit-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.benefit-card{
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+  transition:.3s;
+}
+
+.benefit-card:hover{
+  transform:translateY(-8px);
+}
+
+.benefit-icon{
+  color:#B8862E;
+  margin-bottom:15px;
+}
+
+.benefit-card h3{
+  margin-bottom:15px;
+  color:#16233A;
+}
+
+.benefit-card p{
+  color:#666;
+  line-height:24px;
+}
+/* Industries */
+
+.industries{
+  max-width:1200px;
+  margin:auto;
+  padding:70px 20px;
+  text-align:center;
+}
+
+.industries h2{
+  font-size:38px;
+  color:#16233A;
+  margin-bottom:20px;
+}
+
+.industry-text{
+  color:#666;
+  font-size:18px;
+  margin-bottom:40px;
+  line-height:28px;
+}
+
+.industry-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.industry-card{
+  background:#16233A;
+  color:#fff;
+  padding:20px;
+  border-radius:8px;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.industry-card:hover{
+  background:#B8862E;
+  color:#16233A;
+  transform:translateY(-5px);
+}
+
+/* CTA */
+
+.cta{
+  background:#16233A;
+  color:#fff;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.cta h2{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.cta p{
+  font-size:18px;
+  line-height:30px;
+  margin-bottom:30px;
+}
+
+.cta-btn{
+  background:#B8862E;
+  color:#16233A;
+  border:none;
+  padding:15px 35px;
+  border-radius:6px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.cta-btn:hover{
+  background:#fff;
+}
+
+/* Contact */
+
+.contact-info{
+  max-width:1200px;
+  margin:auto;
+  padding:70px 20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.contact-card{
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+  transition:.3s;
+}
+
+.contact-card:hover{
+  transform:translateY(-8px);
+}
+
+.contact-card h3{
+  color:#16233A;
+  margin-bottom:15px;
+}
+
+.contact-card p{
+  color:#666;
+  line-height:28px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .employer-hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-left h1{
+    font-size:36px;
+  }
+
+  .benefits h2,
+  .industries h2,
+  .cta h2{
+    font-size:30px;
+  }
+
+  .cta p{
+    font-size:16px;
+  }
+
+  .contact-info{
+    grid-template-columns:1fr;
+  }
+
+}

@@ -11,6 +11,9 @@
 .brand { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 700; letter-spacing: -.8px; color: #17233a; text-decoration: none; }
 .brand-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: #fff; background: #167d79; font-family: Georgia, serif; font-size: 18px; }
 .brand-muted { color: #167d79; }
+.nav-links { display: flex; align-items: center; gap: 33px; margin-left: 130px; }
+.nav-links a { color: #657085; font-size: 14px; font-weight: 600; text-decoration: none; transition: color .2s; }
+.nav-links a:hover, .nav-links a.active { color: #167d79; }
 .nav-cta { padding: 11px 16px; border-radius: 6px; color: #fff; background: #17233a; font-size: 13px; font-weight: 700; text-decoration: none; }
 .nav-cta span { margin-left: 5px; color: #8ee2d1; }
 
